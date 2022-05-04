@@ -1,4 +1,4 @@
 Welcome to the hackathon2017 wiki!
 
-* [[WBAI ハッカソン 2017 (日本語の情報)|日本語の情報]]
-* [[WBAI Hackathon 2017 (Information in English)|Information in English]]
+* [日本語の情報](https://github.com/wbap/hackathon-2017-sample/wiki)
+* [Information in English](https://github.com/wbap/hackathon-2017-sample/wiki/Instruction-for-the-Sample-Code)
